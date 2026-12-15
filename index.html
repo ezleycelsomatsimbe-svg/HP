@@ -1,0 +1,715 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Hamir | Astral Express</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d20;
+    color: #eef3ff;
+    font-family: 'Manrope', sans-serif;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -3;
+    background:
+    radial-gradient(circle at 50% 40%, #263b66, #101a35 48%, #080d20 85%);
+}
+
+.stars {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+    radial-gradient(2px 2px at 20% 30%, white 98%, transparent),
+    radial-gradient(1px 1px at 80% 20%, white 98%, transparent),
+    radial-gradient(2px 2px at 60% 70%, #8de7ed 98%, transparent),
+    radial-gradient(1px 1px at 40% 80%, white 98%, transparent),
+    radial-gradient(2px 2px at 90% 60%, #e7c98a 98%, transparent);
+    background-size: 350px 350px;
+    animation: stars 5s infinite alternate;
+}
+
+@keyframes stars {
+    from { opacity: .3; }
+    to { opacity: 1; }
+}
+
+header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ffffff15;
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #8de7ed;
+}
+
+.logo span {
+    display: block;
+    font-size: 7px;
+    color: #8494b4;
+    margin-top: 5px;
+}
+
+.connection {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 8px;
+    color: #91d9c3;
+    letter-spacing: 2px;
+}
+
+.connection i {
+    display: inline-block;
+    background: #7de6bb;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #7de6bb;
+    margin-right: 7px;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    padding: 130px 20px 90px;
+    overflow: hidden;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    animation: entrance 1.5s ease;
+}
+
+@keyframes entrance {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.eyebrow {
+    font-family: 'Orbitron', sans-serif;
+    color: #8de7ed;
+    font-size: 9px;
+    letter-spacing: 4px;
+    margin-bottom: 35px;
+}
+
+.transmission {
+    color: #a6b5d0;
+    font: 9px 'Orbitron', sans-serif;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.transmission span {
+    color: #7de6bb;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
+
+h1 {
+    font: 800 clamp(48px, 10vw, 120px)/.9 'Orbitron', sans-serif;
+    letter-spacing: -5px;
+}
+
+h1 em {
+    font-style: normal;
+    color: transparent;
+    -webkit-text-stroke: 1px #8de7ed;
+}
+
+h1 b {
+    color: #e7c98a;
+}
+
+.name {
+    font: 600 11px 'Orbitron', sans-serif;
+    letter-spacing: 5px;
+    color: #e7c98a;
+    margin: 35px 0 18px;
+}
+
+.age {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+}
+
+.age strong {
+    font: 55px 'Orbitron', sans-serif;
+    color: #e7c98a;
+    text-shadow: 0 0 30px #e7c98a66;
+}
+
+.age span {
+    text-align: left;
+    font: 9px/1.7 'Orbitron', sans-serif;
+    color: #a9b7d0;
+    letter-spacing: 2px;
+}
+
+.age span b {
+    color: #8de7ed;
+}
+
+.subtitle {
+    font-size: 13px;
+    line-height: 2;
+    color: #b8c5dc;
+    margin: 25px 0 35px;
+}
+
+.button {
+    display: inline-block;
+    text-decoration: none;
+    padding: 16px 25px;
+    border: 1px solid #8de7ed;
+    color: #8de7ed;
+    font: 10px 'Orbitron', sans-serif;
+    letter-spacing: 2px;
+    transition: .4s;
+}
+
+.button:hover {
+    background: #8de7ed22;
+    box-shadow: 0 0 30px #8de7ed55;
+    transform: translateY(-4px);
+}
+
+.planet {
+    position: absolute;
+    right: -100px;
+    top: 25%;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #b4d8e5, #47618c 40%, #111b3b 75%);
+    box-shadow: 0 0 100px #779ac044;
+    opacity: .5;
+    animation: float 7s infinite ease-in-out;
+}
+
+.planet::before,
+.planet::after {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 120px;
+    border: 2px solid #a6dce477;
+    border-radius: 50%;
+    top: 110px;
+    left: -50px;
+    transform: rotate(-25deg);
+}
+
+.planet::after {
+    transform: rotate(35deg);
+    border-color: #e7c98a66;
+}
+
+@keyframes float {
+    50% { transform: translateY(-25px); }
+}
+
+.scroll {
+    position: absolute;
+    bottom: 30px;
+    font: 8px 'Orbitron', sans-serif;
+    letter-spacing: 3px;
+    color: #8a9dbd;
+}
+
+.scroll span {
+    display: block;
+    color: #8de7ed;
+    font-size: 20px;
+    margin-top: 8px;
+}
+
+.message-section {
+    padding: 120px 8%;
+    background: linear-gradient(180deg, #0a1126, #101a35);
+}
+
+.section-number {
+    color: #8de7ed;
+    font: 10px 'Orbitron', sans-serif;
+    letter-spacing: 3px;
+    margin-bottom: 55px;
+}
+
+.message-layout {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 60px;
+}
+
+.message-title h2 {
+    font: 50px/1.15 'Playfair Display', serif;
+    margin-top: 25px;
+}
+
+.message-title h2 em {
+    color: #e7c98a;
+}
+
+.message-title p {
+    color: #8de7ed;
+    font: 9px 'Orbitron', sans-serif;
+    letter-spacing: 3px;
+}
+
+.message-card {
+    background: linear-gradient(140deg, #1b2b4a, #111b34);
+    border: 1px solid #8de7ed44;
+    padding: 35px;
+    position: relative;
+    box-shadow: 0 20px 70px #0005;
+}
+
+.message-card::before {
+    content: "";
+    position: absolute;
+    inset: 7px;
+    border: 1px solid #ffffff12;
+    pointer-events: none;
+}
+
+.card-label {
+    display: flex;
+    justify-content: space-between;
+    color: #8de7ed;
+    font: 8px 'Orbitron', sans-serif;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.message-card p {
+    font-size: 14px;
+    line-height: 2.1;
+    color: #c5d1e4;
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+
+.message-card .greeting {
+    font: 22px 'Playfair Display', serif;
+    color: #f0dfb8;
+}
+
+.message-card strong {
+    color: #8de7ed;
+}
+
+.highlight {
+    color: #e7c98a !important;
+    font: italic 18px/1.8 'Playfair Display', serif !important;
+    padding: 15px;
+    border-left: 2px solid #e7c98a;
+    background: #e7c98a0c;
+}
+
+.signature {
+    font: 23px 'Playfair Display', serif !important;
+    color: #e7c98a !important;
+    margin-top: 30px;
+}
+
+.signature span {
+    color: #8de7ed;
+}
+
+.ending {
+    min-height: 650px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px;
+    background: radial-gradient(circle, #1c3052, #080d20 75%);
+}
+
+.ending .symbol {
+    font-size: 40px;
+    color: #e7c98a;
+    animation: stars 2s infinite alternate;
+}
+
+.ending h2 {
+    font: 800 clamp(40px, 8vw, 85px) 'Orbitron', sans-serif;
+    margin: 25px 0;
+}
+
+.ending h2 em {
+    font-style: normal;
+    color: transparent;
+    -webkit-text-stroke: 1px #8de7ed;
+}
+
+.ending p {
+    color: #b6c5dd;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.final-message {
+    margin-top: 35px;
+    padding: 17px 25px;
+    border-block: 1px solid #e7c98a77;
+    color: #e7c98a;
+    font: 10px 'Orbitron', sans-serif;
+    letter-spacing: 3px;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    font: 8px 'Orbitron', sans-serif;
+    letter-spacing: 2px;
+    color: #7185a9;
+    border-top: 1px solid #ffffff15;
+}
+
+footer span {
+    color: #e7c98a;
+}
+
+.spark {
+    position: fixed;
+    pointer-events: none;
+    z-index: 20;
+    color: #8de7ed;
+    animation: sparkle 1.2s forwards;
+}
+
+@keyframes sparkle {
+    from { opacity: 1; transform: translateY(0) scale(.5); }
+    to { opacity: 0; transform: translateY(-65px) scale(1.5); }
+}
+
+@media(max-width: 800px) {
+    .planet {
+        right: -250px;
+        opacity: .25;
+    }
+    .message-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+    .message-title h2 {
+        font-size: 43px;
+    }
+}
+
+@media(max-width: 500px) {
+    header {
+        padding: 20px;
+    }
+    .connection {
+        font-size: 6px;
+    }
+    .hero {
+        min-height: 780px;
+    }
+    h1 {
+        letter-spacing: -3px;
+    }
+    .name {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+    .message-section {
+        padding: 85px 17px;
+    }
+    .message-card {
+        padding: 25px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<header>
+    <div class="logo">
+        ✦ ASTRAL EXPRESS
+        <span>PERSONAL TRANSMISSION</span>
+    </div>
+
+    <div class="connection">
+        <i></i> SIGNAL CONNECTED
+    </div>
+</header>
+
+<main>
+
+<section class="hero">
+
+    <div class="planet"></div>
+
+    <div class="hero-content">
+
+        <p class="eyebrow">A NEW JOURNEY BEGINS</p>
+
+        <p class="transmission">
+            INCOMING TRANSMISSION <span>●</span>
+        </p>
+
+        <h1>
+            HAPPY<br>
+            <em>BIRTHDAY</em><b>.</b>
+        </h1>
+
+        <div class="name">
+            HAMIR AMORIM PERY
+        </div>
+
+        <div class="age">
+            <strong>21</strong>
+            <span>YEARS<br><b>UNLOCKED</b></span>
+        </div>
+
+        <p class="subtitle">
+            Hoje, o universo celebra a tua existência.<br>
+            Prepara-te: a próxima grande aventura começa agora.
+        </p>
+
+        <a href="#message" class="button">
+            ✧ ABRIR TRANSMISSÃO ↘
+        </a>
+
+    </div>
+
+    <div class="scroll">
+        SCROLL TO CONTINUE
+        <span>↓</span>
+    </div>
+
+</section>
+
+
+<section class="message-section" id="message">
+
+    <div class="section-number">
+        01 ━━━ THE MESSAGE
+    </div>
+
+    <div class="message-layout">
+
+        <div class="message-title">
+            <p>A NOTE FROM THE STARS</p>
+
+            <h2>
+                Para o próximo<br>
+                capítulo da tua<br>
+                <em>jornada.</em>
+            </h2>
+        </div>
+
+        <div class="message-card">
+
+            <div class="card-label">
+                <span>PERSONAL LOG / 21.0</span>
+                <span>✦ ✧ ✦</span>
+            </div>
+
+            <p class="greeting">
+                Caro Hamir,
+            </p>
+
+            <p>
+                Hoje não é apenas mais uma data no calendário.
+                É a celebração de <strong>21 anos de existência</strong>,
+                de caminhos percorridos, desafios superados e
+                momentos que fizeram de ti quem és.
+            </p>
+
+            <p>
+                Que este novo ciclo seja como uma viagem pelas estrelas:
+                cheio de mundos por descobrir, pessoas extraordinárias
+                pelo caminho e oportunidades que te levem muito além
+                do que imaginaste.
+            </p>
+
+            <p>
+                Quando surgirem obstáculos, que nunca te falte coragem
+                para continuar. Quando o caminho parecer incerto,
+                que a tua própria luz te ajude a encontrar a rota.
+                E quando alcançares uma conquista, que tenhas sempre
+                alguém com quem partilhar a alegria.
+            </p>
+
+            <p class="highlight">
+                Não precisas de conhecer todo o mapa para começar
+                uma grande aventura. Basta teres coragem para dar
+                o próximo passo.
+            </p>
+
+            <p>
+                Que a sorte esteja do teu lado, que os teus sonhos
+                ganhem forma e que cada novo destino te traga
+                uma razão para sorrir.
+            </p>
+
+            <p class="signature">
+                Feliz 21.º aniversário, Hamir! <span>✦</span>
+            </p>
+
+            <div class="card-label">
+                <span>END OF TRANSMISSION</span>
+                <span>WITH FRIENDSHIP — ✧</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="ending">
+
+    <div class="symbol">✦</div>
+
+    <p class="eyebrow">02 / NEXT DESTINATION</p>
+
+    <h2>
+        THE UNIVERSE<br>
+        <em>IS YOURS.</em>
+    </h2>
+
+    <p>
+        21 anos. Infinitas possibilidades.<br>
+        Que a tua história continue a ser a tua maior aventura.
+    </p>
+
+    <div class="final-message">
+        HAPPY BIRTHDAY, HAMIR ✦
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    ASTRAL EXPRESS <span>✦</span>
+    ONE MORE YEAR. COUNTLESS NEW WORLDS.
+</footer>
+
+<script>
+// Efeito de estrelas ao clicar no site
+document.addEventListener("click", function(e) {
+
+    if (e.target.closest("a")) return;
+
+    const star = document.createElement("span");
+
+    star.className = "spark";
+    star.innerHTML = Math.random() > .5 ? "✦" : "✧";
+
+    star.style.left = e.clientX + "px";
+    star.style.top = e.clientY + "px";
+
+    star.style.fontSize =
+        (12 + Math.random() * 15) + "px";
+
+    document.body.appendChild(star);
+
+    setTimeout(() => {
+        star.remove();
+    }, 1200);
+
+});
+
+
+// Pequena animação de entrada
+window.addEventListener("load", function() {
+
+    document.querySelector(".hero-content").style.opacity = "1";
+
+});
+
+
+// Revelação suave da mensagem ao chegar à secção
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.animate(
+                [
+                    { opacity: 0, transform: "translateY(30px)" },
+                    { opacity: 1, transform: "translateY(0)" }
+                ],
+                {
+                    duration: 1100,
+                    easing: "ease-out",
+                    fill: "both"
+                }
+            );
+
+            observer.unobserve(entry.target);
+
+        }
+
+    });
+
+}, { threshold: 0.15 });
+
+document.querySelectorAll(
+    ".message-title, .message-card, .ending h2"
+).forEach(element => observer.observe(element));
+
+</script>
+
+</body>
+</html>
